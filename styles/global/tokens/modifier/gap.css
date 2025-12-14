@@ -1,8 +1,8 @@
 :root {
   /* Spacing */
-  --gap-xs: 0.25rem;
-  --gap-sm: 0.5rem;
-  --gap-md: 0.75rem;
-  --gap-lg: 1rem;
-  --gap-xl: 1.5rem;
+  --gap-xs: 0.64rem;
+  --gap-sm: 0.8rem;
+  --gap-md: 1rem;
+  --gap-lg: 1.25rem;
+  --gap-xl: 1.5625rem;
 }

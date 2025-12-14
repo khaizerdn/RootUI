@@ -1,9 +1,9 @@
 :root {
   /* Border Radius */
-  --border-radius-xs: 0.25rem;
-  --border-radius-sm: 0.5rem;
-  --border-radius-md: 0.75rem;
-  --border-radius-lg: 1rem;
-  --border-radius-xl: 1.5rem;
+  --border-radius-xs: 0.64rem;
+  --border-radius-sm: 0.8rem;
+  --border-radius-md: 1rem;
+  --border-radius-lg: 1.25rem;
+  --border-radius-xl: 1.5625rem;
   --border-radius-full: 9999px;
 }

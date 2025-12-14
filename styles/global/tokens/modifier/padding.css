@@ -1,8 +1,8 @@
 :root {
   /* Padding */
-  --padding-xs: 0.25rem;
-  --padding-sm: 0.5rem;
-  --padding-md: 0.75rem;
-  --padding-lg: 1rem;
-  --padding-xl: 1.5rem;
+  --padding-xs: 0.64rem;
+  --padding-sm: 0.8rem;
+  --padding-md: 1rem;
+  --padding-lg: 1.25rem;
+  --padding-xl: 1.5625rem;
 }
