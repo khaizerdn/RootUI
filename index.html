@@ -3,34 +3,119 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UI Architecture Showcase</title>
+    <title>Design System</title>
     <link rel="stylesheet" href="styles/index.css">
     <style>
-        .showcase-section {
+        .header {
             padding: var(--padding-xl);
-            margin: var(--margin-lg);
+            background: var(--color-primary-001-default);
+            border-bottom: 1px solid var(--color-primary-002-default);
+        }
+        
+        .header h1 {
+            margin: 0;
+            color: var(--font-color-default);
+        }
+        
+        .header p {
+            margin: var(--margin-sm) 0 0 0;
+            color: var(--font-color-muted);
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--gap-lg);
+            padding: var(--padding-xl);
+        }
+        
+        .card {
+            background: var(--color-primary-001-default);
+            border-radius: var(--border-radius-md);
+            padding: var(--padding-lg);
+            border: 1px solid var(--color-primary-002-default);
+        }
+        
+        .card h2 {
+            margin: 0 0 var(--margin-md) 0;
+            color: var(--font-color-default);
+            font-size: var(--font-size-lg);
+        }
+        
+        .card h3 {
+            margin: var(--margin-md) 0 var(--margin-sm) 0;
+            color: var(--font-color-default);
+            font-size: var(--font-size-md);
+            font-weight: var(--font-weight-medium);
+        }
+        
+        .card p {
+            margin: var(--margin-xs) 0;
+            color: var(--font-color-muted);
+        }
+        
+        .color-grid {
+            display: grid;
+            grid-template-columns: repeat(6, 1fr);
+            gap: var(--gap-sm);
+            margin: var(--margin-md) 0;
+        }
+        
+        .color-swatch {
+            aspect-ratio: 1;
+            border-radius: var(--border-radius-sm);
+            border: 1px solid var(--color-primary-002-default);
+        }
+        
+        .color-label {
+            font-size: var(--font-size-xs);
+            color: var(--font-color-muted);
+            margin-top: var(--margin-xs);
+            text-align: center;
+        }
+        
+        .demo-box {
+            background: var(--color-primary-002-default);
+            border-radius: var(--border-radius-sm);
+            padding: var(--padding-md);
+            margin: var(--margin-sm) 0;
+            color: var(--font-color-default);
+        }
+        
+        .demo-row {
+            display: flex;
+            gap: var(--gap-md);
+            align-items: center;
+            flex-wrap: wrap;
+            margin: var(--margin-sm) 0;
+        }
+        
+        .demo-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: var(--gap-xs);
+        }
+        
+        .status-badge {
+            display: inline-block;
+            padding: var(--padding-xs) var(--padding-sm);
+            border-radius: var(--border-radius-sm);
+            font-size: var(--font-size-sm);
+            margin: var(--margin-xs) var(--margin-xs) var(--margin-xs) 0;
+        }
+        
+        .shadow-demo {
+            width: 80px;
+            height: 80px;
             background: var(--color-primary-001-default);
             border-radius: var(--border-radius-md);
         }
         
-        .showcase-section h2 {
-            margin-bottom: var(--margin-lg);
-        }
-        
-        .color-swatch {
+        .spacing-visual {
+            background: var(--color-primary-002-default);
+            border-radius: var(--border-radius-xs);
             display: inline-block;
-            width: 60px;
-            height: 60px;
-            margin: var(--margin-sm);
-            border-radius: var(--border-radius-sm);
-            border: 1px solid var(--color-primary-001-default);
-        }
-        
-        .spacing-demo {
-            background: var(--color-primary-001-hover);
-            padding: var(--padding-lg);
-            margin: var(--margin-lg);
-            border-radius: var(--border-radius-sm);
         }
     </style>
 </head>
@@ -41,211 +126,296 @@
                 <div class="container-content">
                     <div class="content">
                         <div class="content-wrapper">
-                            <div class="showcase-section">
-                                <h1>UI Architecture Showcase</h1>
-                                <p>This page demonstrates the UI architectural system with design tokens, typography, and layout components.</p>
+                            <div class="header">
+                                <h1>Design System</h1>
+                                <p>Comprehensive design tokens and components</p>
                             </div>
-
-                            <div class="showcase-section">
-                                <h2>Typography</h2>
-                                <h1>Heading 1 - Main Title</h1>
-                                <h2>Heading 2 - Section Title</h2>
-                                <h3>Heading 3 - Subsection</h3>
-                                <h4>Heading 4 - Minor Section</h4>
-                                <h5>Heading 5 - Small Heading</h5>
-                                <h6>Heading 6 - Smallest Heading</h6>
-                                <p>This is a regular paragraph demonstrating the default paragraph styling. It uses the Inter font family and follows the design system's typography scale.</p>
-                                <p class="small">This is a small paragraph variant for secondary text or captions.</p>
-                            </div>
-
-                            <div class="showcase-section">
-                                <h2>Design Tokens - Colors</h2>
-                                <p>Primary 000 (Main Background Layer):</p>
-                                <div>
-                                    <div class="color-swatch" style="background: var(--color-primary-000-disabled);" title="Disabled"></div>
-                                    <div class="color-swatch" style="background: var(--color-primary-000-muted);" title="Muted"></div>
-                                    <div class="color-swatch" style="background: var(--color-primary-000-default);" title="Default"></div>
-                                    <div class="color-swatch" style="background: var(--color-primary-000-hover);" title="Hover"></div>
-                                    <div class="color-swatch" style="background: var(--color-primary-000-focus);" title="Focus"></div>
-                                    <div class="color-swatch" style="background: var(--color-primary-000-active);" title="Active"></div>
+                            
+                            <div class="grid">
+                                <!-- Colors - Primary Layers -->
+                                <div class="card">
+                                    <h2>Primary Colors</h2>
+                                    <h3>Layer 000</h3>
+                                    <div class="color-grid">
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-primary-000-disabled);"></div>
+                                            <div class="color-label">Disabled</div>
+                                        </div>
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-primary-000-muted);"></div>
+                                            <div class="color-label">Muted</div>
+                                        </div>
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-primary-000-default);"></div>
+                                            <div class="color-label">Default</div>
+                                        </div>
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-primary-000-hover);"></div>
+                                            <div class="color-label">Hover</div>
+                                        </div>
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-primary-000-focus);"></div>
+                                            <div class="color-label">Focus</div>
+                                        </div>
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-primary-000-active);"></div>
+                                            <div class="color-label">Active</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <h3>Layer 001</h3>
+                                    <div class="color-grid">
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-primary-001-disabled);"></div>
+                                            <div class="color-label">Disabled</div>
+                                        </div>
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-primary-001-muted);"></div>
+                                            <div class="color-label">Muted</div>
+                                        </div>
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-primary-001-default);"></div>
+                                            <div class="color-label">Default</div>
+                                        </div>
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-primary-001-hover);"></div>
+                                            <div class="color-label">Hover</div>
+                                        </div>
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-primary-001-focus);"></div>
+                                            <div class="color-label">Focus</div>
+                                        </div>
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-primary-001-active);"></div>
+                                            <div class="color-label">Active</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <h3>Layer 002</h3>
+                                    <div class="color-grid">
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-primary-002-disabled);"></div>
+                                            <div class="color-label">Disabled</div>
+                                        </div>
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-primary-002-muted);"></div>
+                                            <div class="color-label">Muted</div>
+                                        </div>
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-primary-002-default);"></div>
+                                            <div class="color-label">Default</div>
+                                        </div>
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-primary-002-hover);"></div>
+                                            <div class="color-label">Hover</div>
+                                        </div>
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-primary-002-focus);"></div>
+                                            <div class="color-label">Focus</div>
+                                        </div>
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-primary-002-active);"></div>
+                                            <div class="color-label">Active</div>
+                                        </div>
+                                    </div>
                                 </div>
-                                <p style="margin-top: var(--margin-lg);">Primary 001 (Card/Second Layer):</p>
-                                <div>
-                                    <div class="color-swatch" style="background: var(--color-primary-001-disabled);" title="Disabled"></div>
-                                    <div class="color-swatch" style="background: var(--color-primary-001-muted);" title="Muted"></div>
-                                    <div class="color-swatch" style="background: var(--color-primary-001-default);" title="Default"></div>
-                                    <div class="color-swatch" style="background: var(--color-primary-001-hover);" title="Hover"></div>
-                                    <div class="color-swatch" style="background: var(--color-primary-001-focus);" title="Focus"></div>
-                                    <div class="color-swatch" style="background: var(--color-primary-001-active);" title="Active"></div>
+                                
+                                <!-- Secondary Colors -->
+                                <div class="card">
+                                    <h2>Secondary Colors</h2>
+                                    <div class="color-grid">
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-secondary-disabled);"></div>
+                                            <div class="color-label">Disabled</div>
+                                        </div>
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-secondary-muted);"></div>
+                                            <div class="color-label">Muted</div>
+                                        </div>
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-secondary-default);"></div>
+                                            <div class="color-label">Default</div>
+                                        </div>
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-secondary-hover);"></div>
+                                            <div class="color-label">Hover</div>
+                                        </div>
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-secondary-focus);"></div>
+                                            <div class="color-label">Focus</div>
+                                        </div>
+                                        <div>
+                                            <div class="color-swatch" style="background: var(--color-secondary-active);"></div>
+                                            <div class="color-label">Active</div>
+                                        </div>
+                                    </div>
                                 </div>
-                                <p style="margin-top: var(--margin-lg);">Primary 002 (Third Layer):</p>
-                                <div>
-                                    <div class="color-swatch" style="background: var(--color-primary-002-disabled);" title="Disabled"></div>
-                                    <div class="color-swatch" style="background: var(--color-primary-002-muted);" title="Muted"></div>
-                                    <div class="color-swatch" style="background: var(--color-primary-002-default);" title="Default"></div>
-                                    <div class="color-swatch" style="background: var(--color-primary-002-hover);" title="Hover"></div>
-                                    <div class="color-swatch" style="background: var(--color-primary-002-focus);" title="Focus"></div>
-                                    <div class="color-swatch" style="background: var(--color-primary-002-active);" title="Active"></div>
+                                
+                                <!-- Font Colors -->
+                                <div class="card">
+                                    <h2>Font Colors</h2>
+                                    <div class="demo-box" style="background: var(--color-primary-000-default);">
+                                        <p style="color: var(--font-color-disabled); margin: var(--margin-xs) 0;">Disabled (50%)</p>
+                                        <p style="color: var(--font-color-muted); margin: var(--margin-xs) 0;">Muted (70%)</p>
+                                        <p style="color: var(--font-color-default); margin: var(--margin-xs) 0;">Default (100%)</p>
+                                        <p style="color: var(--font-color-hover); margin: var(--margin-xs) 0;">Hover (blue)</p>
+                                        <p style="color: var(--font-color-focus); margin: var(--margin-xs) 0;">Focus (blue)</p>
+                                        <p style="color: var(--font-color-active); margin: var(--margin-xs) 0;">Active (blue)</p>
+                                    </div>
                                 </div>
-                                <hr>
-                                <p>Font color states:</p>
-                                <div style="background: var(--color-primary-000-default); padding: var(--padding-md); border-radius: var(--border-radius-sm); margin: var(--margin-sm) 0;">
-                                    <p style="color: var(--font-color-disabled); margin: var(--margin-xs) 0;">Font color disabled (50%)</p>
-                                    <p style="color: var(--font-color-muted); margin: var(--margin-xs) 0;">Font color muted (70%)</p>
-                                    <p style="color: var(--font-color-default); margin: var(--margin-xs) 0;">Font color default (100%)</p>
-                                    <p style="color: var(--font-color-hover); margin: var(--margin-xs) 0;">Font color hover (95%)</p>
-                                    <p style="color: var(--font-color-focus); margin: var(--margin-xs) 0;">Font color focus (90%)</p>
-                                    <p style="color: var(--font-color-active); margin: var(--margin-xs) 0;">Font color active (85%)</p>
+                                
+                                <!-- Status Colors -->
+                                <div class="card">
+                                    <h2>Status Colors</h2>
+                                    <p style="color: var(--font-color-status-danger);">Danger</p>
+                                    <p style="color: var(--font-color-status-success);">Success</p>
+                                    <p style="color: var(--font-color-status-warning);">Warning</p>
+                                    <p style="color: var(--font-color-status-inform);">Inform</p>
                                 </div>
-                                <p style="margin-top: var(--margin-lg);">Status colors:</p>
-                                <p style="color: var(--font-color-status-danger);">Danger status text</p>
-                                <p style="color: var(--font-color-status-success);">Success status text</p>
-                                <p style="color: var(--font-color-status-warning);">Warning status text</p>
-                                <p style="color: var(--font-color-status-inform);">Inform status text</p>
-                            </div>
-
-                            <div class="showcase-section">
-                                <h2>Design Tokens - Spacing</h2>
-                                <div class="spacing-demo" style="gap: var(--gap-sm);">
-                                    <p>Gap sm (0.5rem)</p>
+                                
+                                <!-- Typography -->
+                                <div class="card">
+                                    <h2>Typography</h2>
+                                    <h1>Heading 1</h1>
+                                    <h2>Heading 2</h2>
+                                    <h3>Heading 3</h3>
+                                    <h4>Heading 4</h4>
+                                    <h5>Heading 5</h5>
+                                    <h6>Heading 6</h6>
+                                    <p>Regular paragraph text demonstrating the default styling.</p>
+                                    <p class="small">Small paragraph variant for secondary text.</p>
                                 </div>
-                                <div class="spacing-demo" style="gap: var(--gap-lg);">
-                                    <p>Gap lg (1rem)</p>
+                                
+                                <!-- Font Sizes -->
+                                <div class="card">
+                                    <h2>Font Sizes</h2>
+                                    <p style="font-size: var(--font-size-xs);">xs (0.75rem)</p>
+                                    <p style="font-size: var(--font-size-sm);">sm (0.875rem)</p>
+                                    <p style="font-size: var(--font-size-md);">md (1rem) - Default</p>
+                                    <p style="font-size: var(--font-size-lg);">lg (1.125rem)</p>
+                                    <p style="font-size: var(--font-size-xl);">xl (1.25rem)</p>
                                 </div>
-                                <div class="spacing-demo" style="gap: var(--gap-xl);">
-                                    <p>Gap xl (1.5rem)</p>
+                                
+                                <!-- Font Weights -->
+                                <div class="card">
+                                    <h2>Font Weights</h2>
+                                    <p style="font-weight: var(--font-weight-thin);">Thin (100)</p>
+                                    <p style="font-weight: var(--font-weight-light);">Light (300)</p>
+                                    <p style="font-weight: var(--font-weight-normal);">Normal (400) - Default</p>
+                                    <p style="font-weight: var(--font-weight-medium);">Medium (500)</p>
+                                    <p style="font-weight: var(--font-weight-semi-bold);">Semi Bold (600)</p>
+                                    <p style="font-weight: var(--font-weight-bold);">Bold (700)</p>
+                                    <p style="font-weight: var(--font-weight-black);">Black (900)</p>
                                 </div>
-                            </div>
-
-                            <div class="showcase-section">
-                                <h2>Design Tokens - Border Radius</h2>
-                                <div style="display: flex; gap: var(--gap-lg); flex-wrap: wrap;">
-                                    <div style="width: 80px; height: 80px; background: var(--color-primary-001-default); border-radius: var(--border-radius-xs);"></div>
-                                    <div style="width: 80px; height: 80px; background: var(--color-primary-001-default); border-radius: var(--border-radius-sm);"></div>
-                                    <div style="width: 80px; height: 80px; background: var(--color-primary-001-default); border-radius: var(--border-radius-md);"></div>
-                                    <div style="width: 80px; height: 80px; background: var(--color-primary-001-default); border-radius: var(--border-radius-lg);"></div>
-                                    <div style="width: 80px; height: 80px; background: var(--color-primary-001-default); border-radius: var(--border-radius-xl);"></div>
-                                    <div style="width: 80px; height: 80px; background: var(--color-primary-001-default); border-radius: var(--border-radius-full);"></div>
+                                
+                                <!-- Spacing -->
+                                <div class="card">
+                                    <h2>Spacing</h2>
+                                    <h3>Gap</h3>
+                                    <div class="demo-row">
+                                        <div class="demo-item">
+                                            <div style="display: flex; gap: var(--gap-xs);">
+                                                <div class="spacing-visual" style="width: 20px; height: 20px;"></div>
+                                                <div class="spacing-visual" style="width: 20px; height: 20px;"></div>
+                                            </div>
+                                            <div class="color-label">xs</div>
+                                        </div>
+                                        <div class="demo-item">
+                                            <div style="display: flex; gap: var(--gap-sm);">
+                                                <div class="spacing-visual" style="width: 20px; height: 20px;"></div>
+                                                <div class="spacing-visual" style="width: 20px; height: 20px;"></div>
+                                            </div>
+                                            <div class="color-label">sm</div>
+                                        </div>
+                                        <div class="demo-item">
+                                            <div style="display: flex; gap: var(--gap-md);">
+                                                <div class="spacing-visual" style="width: 20px; height: 20px;"></div>
+                                                <div class="spacing-visual" style="width: 20px; height: 20px;"></div>
+                                            </div>
+                                            <div class="color-label">md</div>
+                                        </div>
+                                        <div class="demo-item">
+                                            <div style="display: flex; gap: var(--gap-lg);">
+                                                <div class="spacing-visual" style="width: 20px; height: 20px;"></div>
+                                                <div class="spacing-visual" style="width: 20px; height: 20px;"></div>
+                                            </div>
+                                            <div class="color-label">lg</div>
+                                        </div>
+                                        <div class="demo-item">
+                                            <div style="display: flex; gap: var(--gap-xl);">
+                                                <div class="spacing-visual" style="width: 20px; height: 20px;"></div>
+                                                <div class="spacing-visual" style="width: 20px; height: 20px;"></div>
+                                            </div>
+                                            <div class="color-label">xl</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <h3>Padding</h3>
+                                    <div class="demo-box" style="padding: var(--padding-xs);">xs (0.25rem)</div>
+                                    <div class="demo-box" style="padding: var(--padding-sm);">sm (0.5rem)</div>
+                                    <div class="demo-box" style="padding: var(--padding-md);">md (0.75rem)</div>
+                                    <div class="demo-box" style="padding: var(--padding-lg);">lg (1rem)</div>
+                                    <div class="demo-box" style="padding: var(--padding-xl);">xl (1.5rem)</div>
+                                    
+                                    <h3>Margin</h3>
+                                    <div>
+                                        <div class="demo-box" style="margin: var(--margin-xs);">xs (0.25rem)</div>
+                                        <div class="demo-box" style="margin: var(--margin-sm);">sm (0.5rem)</div>
+                                        <div class="demo-box" style="margin: var(--margin-md);">md (0.75rem)</div>
+                                        <div class="demo-box" style="margin: var(--margin-lg);">lg (1rem)</div>
+                                        <div class="demo-box" style="margin: var(--margin-xl);">xl (1.5rem)</div>
+                                    </div>
                                 </div>
-                            </div>
-
-                            <div class="showcase-section">
-                                <h2>Layout Components</h2>
-                                <p>The layout system uses flexbox-based containers:</p>
-                                <ul>
-                                    <li><code>.container</code> - Main flex container</li>
-                                    <li><code>.main-container</code> - Horizontal layout container</li>
-                                    <li><code>.container-content</code> - Content wrapper</li>
-                                    <li><code>.content</code> - Main content area with borders</li>
-                                    <li><code>.content-wrapper</code> - Inner content wrapper</li>
-                                </ul>
-                            </div>
-
-                            <div class="showcase-section">
-                                <h2>Responsive Design</h2>
-                                <p>The system includes responsive breakpoints:</p>
-                                <ul>
-                                    <li>Small mobile: 1px - 320px</li>
-                                    <li>Mobile: 320px - 768px</li>
-                                    <li>Tablet: 768px - 1024px</li>
-                                    <li>Desktop: 1024px - 1280px</li>
-                                    <li>Large desktop: 1280px - 1920px</li>
-                                    <li>Full HD: 1920px and above (max-width: 1440px)</li>
-                                </ul>
-                            </div>
-
-                            <div class="showcase-section">
-                                <h2>Font Sizes</h2>
-                                <p style="font-size: var(--font-size-xs);">Font size xs (0.75rem)</p>
-                                <p style="font-size: var(--font-size-sm);">Font size sm (0.875rem)</p>
-                                <p style="font-size: var(--font-size-md);">Font size md (1rem) - Default</p>
-                                <p style="font-size: var(--font-size-lg);">Font size lg (1.125rem)</p>
-                                <p style="font-size: var(--font-size-xl);">Font size xl (1.25rem)</p>
-                            </div>
-
-                            <div class="showcase-section">
-                                <h2>Font Weights</h2>
-                                <p style="font-weight: var(--font-weight-thin);">Font weight thin (100)</p>
-                                <p style="font-weight: var(--font-weight-extra-light);">Font weight extra light (200)</p>
-                                <p style="font-weight: var(--font-weight-light);">Font weight light (300)</p>
-                                <p style="font-weight: var(--font-weight-normal);">Font weight normal (400) - Default</p>
-                                <p style="font-weight: var(--font-weight-medium);">Font weight medium (500)</p>
-                                <p style="font-weight: var(--font-weight-semi-bold);">Font weight semi bold (600)</p>
-                                <p style="font-weight: var(--font-weight-bold);">Font weight bold (700)</p>
-                                <p style="font-weight: var(--font-weight-extra-bold);">Font weight extra bold (800)</p>
-                                <p style="font-weight: var(--font-weight-black);">Font weight black (900)</p>
-                            </div>
-
-                            <div class="showcase-section">
-                                <h2>Padding Tokens</h2>
-                                <div style="background: var(--color-primary-001-default); padding: var(--padding-xs); margin: var(--margin-sm); border-radius: var(--border-radius-sm);">Padding xs (0.25rem)</div>
-                                <div style="background: var(--color-primary-001-default); padding: var(--padding-sm); margin: var(--margin-sm); border-radius: var(--border-radius-sm);">Padding sm (0.5rem)</div>
-                                <div style="background: var(--color-primary-001-default); padding: var(--padding-md); margin: var(--margin-sm); border-radius: var(--border-radius-sm);">Padding md (0.75rem)</div>
-                                <div style="background: var(--color-primary-001-default); padding: var(--padding-lg); margin: var(--margin-sm); border-radius: var(--border-radius-sm);">Padding lg (1rem)</div>
-                                <div style="background: var(--color-primary-001-default); padding: var(--padding-xl); margin: var(--margin-sm); border-radius: var(--border-radius-sm);">Padding xl (1.5rem)</div>
-                            </div>
-
-                            <div class="showcase-section">
-                                <h2>Margin Tokens</h2>
-                                <div style="background: var(--color-primary-001-default); padding: var(--padding-lg); margin: 0; border-radius: var(--border-radius-sm);">Margin 0</div>
-                                <div style="background: var(--color-primary-001-default); padding: var(--padding-lg); margin: var(--margin-xs); border-radius: var(--border-radius-sm);">Margin xs (0.25rem)</div>
-                                <div style="background: var(--color-primary-001-default); padding: var(--padding-lg); margin: var(--margin-sm); border-radius: var(--border-radius-sm);">Margin sm (0.5rem)</div>
-                                <div style="background: var(--color-primary-001-default); padding: var(--padding-lg); margin: var(--margin-lg); border-radius: var(--border-radius-sm);">Margin lg (1rem)</div>
-                                <div style="background: var(--color-primary-001-default); padding: var(--padding-lg); margin: var(--margin-xl); border-radius: var(--border-radius-sm);">Margin xl (1.5rem)</div>
-                            </div>
-
-                            <div class="showcase-section">
-                                <h2>Background Color Variants</h2>
-                                <p>Layer 000 (Main Background) - Default States:</p>
-                                <div style="display: flex; gap: var(--gap-lg); flex-wrap: wrap;">
-                                    <div style="width: 100px; height: 100px; background: var(--color-primary-000-disabled); border-radius: var(--border-radius-sm); border: 1px solid var(--color-primary-001-default);" title="Disabled"></div>
-                                    <div style="width: 100px; height: 100px; background: var(--color-primary-000-muted); border-radius: var(--border-radius-sm); border: 1px solid var(--color-primary-001-default);" title="Muted"></div>
-                                    <div style="width: 100px; height: 100px; background: var(--color-primary-000-default); border-radius: var(--border-radius-sm); border: 1px solid var(--color-primary-001-default);" title="Default"></div>
-                                    <div style="width: 100px; height: 100px; background: var(--color-primary-000-hover); border-radius: var(--border-radius-sm); border: 1px solid var(--color-primary-001-default);" title="Hover"></div>
-                                    <div style="width: 100px; height: 100px; background: var(--color-primary-000-focus); border-radius: var(--border-radius-sm); border: 1px solid var(--color-primary-001-default);" title="Focus"></div>
-                                    <div style="width: 100px; height: 100px; background: var(--color-primary-000-active); border-radius: var(--border-radius-sm); border: 1px solid var(--color-primary-001-default);" title="Active"></div>
+                                
+                                <!-- Border Radius -->
+                                <div class="card">
+                                    <h2>Border Radius</h2>
+                                    <div class="demo-row">
+                                        <div class="demo-item">
+                                            <div class="demo-box" style="width: 60px; height: 60px; padding: 0; border-radius: var(--border-radius-xs);"></div>
+                                            <div class="color-label">xs</div>
+                                        </div>
+                                        <div class="demo-item">
+                                            <div class="demo-box" style="width: 60px; height: 60px; padding: 0; border-radius: var(--border-radius-sm);"></div>
+                                            <div class="color-label">sm</div>
+                                        </div>
+                                        <div class="demo-item">
+                                            <div class="demo-box" style="width: 60px; height: 60px; padding: 0; border-radius: var(--border-radius-md);"></div>
+                                            <div class="color-label">md</div>
+                                        </div>
+                                        <div class="demo-item">
+                                            <div class="demo-box" style="width: 60px; height: 60px; padding: 0; border-radius: var(--border-radius-lg);"></div>
+                                            <div class="color-label">lg</div>
+                                        </div>
+                                        <div class="demo-item">
+                                            <div class="demo-box" style="width: 60px; height: 60px; padding: 0; border-radius: var(--border-radius-xl);"></div>
+                                            <div class="color-label">xl</div>
+                                        </div>
+                                        <div class="demo-item">
+                                            <div class="demo-box" style="width: 60px; height: 60px; padding: 0; border-radius: var(--border-radius-full);"></div>
+                                            <div class="color-label">full</div>
+                                        </div>
+                                    </div>
                                 </div>
-                                <p style="margin-top: var(--margin-lg);">Layer 001 (Cards/Second Layer) - Default States:</p>
-                                <div style="display: flex; gap: var(--gap-lg); flex-wrap: wrap;">
-                                    <div style="width: 100px; height: 100px; background: var(--color-primary-001-disabled); border-radius: var(--border-radius-sm); border: 1px solid var(--color-primary-001-default);" title="Disabled"></div>
-                                    <div style="width: 100px; height: 100px; background: var(--color-primary-001-muted); border-radius: var(--border-radius-sm); border: 1px solid var(--color-primary-001-default);" title="Muted"></div>
-                                    <div style="width: 100px; height: 100px; background: var(--color-primary-001-default); border-radius: var(--border-radius-sm); border: 1px solid var(--color-primary-001-default);" title="Default"></div>
-                                    <div style="width: 100px; height: 100px; background: var(--color-primary-001-hover); border-radius: var(--border-radius-sm); border: 1px solid var(--color-primary-001-default);" title="Hover"></div>
-                                    <div style="width: 100px; height: 100px; background: var(--color-primary-001-focus); border-radius: var(--border-radius-sm); border: 1px solid var(--color-primary-001-default);" title="Focus"></div>
-                                    <div style="width: 100px; height: 100px; background: var(--color-primary-001-active); border-radius: var(--border-radius-sm); border: 1px solid var(--color-primary-001-default);" title="Active"></div>
+                                
+                                <!-- Shadows -->
+                                <div class="card">
+                                    <h2>Shadows</h2>
+                                    <div class="demo-row">
+                                        <div class="demo-item">
+                                            <div class="shadow-demo" style="box-shadow: var(--shadow-1);"></div>
+                                            <div class="color-label">Shadow 1</div>
+                                        </div>
+                                        <div class="demo-item">
+                                            <div class="shadow-demo" style="box-shadow: var(--shadow-2);"></div>
+                                            <div class="color-label">Shadow 2</div>
+                                        </div>
+                                        <div class="demo-item">
+                                            <div class="shadow-demo" style="box-shadow: var(--shadow-3);"></div>
+                                            <div class="color-label">Shadow 3</div>
+                                        </div>
+                                    </div>
                                 </div>
-                                <p style="margin-top: var(--margin-lg);">Layer 002 (Third Layer) - Default States:</p>
-                                <div style="display: flex; gap: var(--gap-lg); flex-wrap: wrap;">
-                                    <div style="width: 100px; height: 100px; background: var(--color-primary-002-disabled); border-radius: var(--border-radius-sm); border: 1px solid var(--color-primary-001-default);" title="Disabled"></div>
-                                    <div style="width: 100px; height: 100px; background: var(--color-primary-002-muted); border-radius: var(--border-radius-sm); border: 1px solid var(--color-primary-001-default);" title="Muted"></div>
-                                    <div style="width: 100px; height: 100px; background: var(--color-primary-002-default); border-radius: var(--border-radius-sm); border: 1px solid var(--color-primary-001-default);" title="Default"></div>
-                                    <div style="width: 100px; height: 100px; background: var(--color-primary-002-hover); border-radius: var(--border-radius-sm); border: 1px solid var(--color-primary-001-default);" title="Hover"></div>
-                                    <div style="width: 100px; height: 100px; background: var(--color-primary-002-focus); border-radius: var(--border-radius-sm); border: 1px solid var(--color-primary-001-default);" title="Focus"></div>
-                                    <div style="width: 100px; height: 100px; background: var(--color-primary-002-active); border-radius: var(--border-radius-sm); border: 1px solid var(--color-primary-001-default);" title="Active"></div>
-                                </div>
-                            </div>
-
-                            <div class="showcase-section">
-                                <h2>Shadows</h2>
-                                <div style="display: flex; gap: var(--gap-xl); flex-wrap: wrap; align-items: center;">
-                                    <div style="width: 120px; height: 120px; background: var(--color-primary-001-default); border-radius: var(--border-radius-md); box-shadow: var(--shadow-1);"></div>
-                                    <div style="width: 120px; height: 120px; background: var(--color-primary-001-default); border-radius: var(--border-radius-md); box-shadow: var(--shadow-2);"></div>
-                                    <div style="width: 120px; height: 120px; background: var(--color-primary-001-default); border-radius: var(--border-radius-md); box-shadow: var(--shadow-3);"></div>
-                                </div>
-                                <p style="margin-top: var(--margin-lg);">Shadow 1, Shadow 2, Shadow 3</p>
-                            </div>
-
-                            <div class="showcase-section">
-                                <h2>Additional Content Section</h2>
-                                <p>This section demonstrates that the page is fully scrollable. You can scroll through all the design tokens and components showcased above.</p>
-                                <p>The UI architecture system provides a comprehensive set of design tokens that can be used consistently across the entire application.</p>
-                                <p>All values are defined as CSS custom properties (variables) in the tokens.css file, making it easy to maintain and update the design system.</p>
-                            </div>
-
-                            <div class="showcase-section">
-                                <h2>End of Showcase</h2>
-                                <p>You've reached the end of the UI Architecture showcase. If you can see this section, the page is successfully scrollable!</p>
-                                <p>All the CSS files have been copied exactly from the source directory (excluding layout.module.css as requested).</p>
                             </div>
                         </div>
                     </div>
@@ -255,4 +425,3 @@
     </div>
 </body>
 </html>
-

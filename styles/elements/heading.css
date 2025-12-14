@@ -1,6 +1,6 @@
 :root {
     /* h1 */
-    --color-h1: var(--font-color-active);
+    --color-h1: var(--font-color-default);
     --font-family-h1: var(--font-family-primary);
     --font-size-h1: 2rem;
     --font-style-h1: normal;
@@ -11,7 +11,7 @@
     --text-transform-h1: none;
 
     /* h2 */
-    --color-h2: var(--font-color-active);
+    --color-h2: var(--font-color-default);
     --font-family-h2: var(--font-family-primary);
     --font-size-h2: 1.5rem;
     --font-style-h2: normal;
@@ -22,7 +22,7 @@
     --text-transform-h2: none;
 
     /* h3 */
-    --color-h3: var(--font-color-active);
+    --color-h3: var(--font-color-default);
     --font-family-h3: var(--font-family-primary);
     --font-size-h3: var(--font-size-xl);
     --font-style-h3: normal;
@@ -33,7 +33,7 @@
     --text-transform-h3: none;
 
     /* h4 */
-    --color-h4: var(--font-color-active);
+    --color-h4: var(--font-color-default);
     --font-family-h4: var(--font-family-primary);
     --font-size-h4: var(--font-size-lg);
     --font-style-h4: normal;
@@ -44,7 +44,7 @@
     --text-transform-h4: none;
 
     /* h5 */
-    --color-h5: var(--font-color-active);
+    --color-h5: var(--font-color-default);
     --font-family-h5: var(--font-family-primary);
     --font-size-h5: var(--font-size-lg);
     --font-style-h5: normal;
@@ -55,7 +55,7 @@
     --text-transform-h5: none;
 
     /* h6 */
-    --color-h6: var(--font-color-active);
+    --color-h6: var(--font-color-default);
     --font-family-h6: var(--font-family-primary);
     --font-size-h6: var(--font-size-md);
     --font-style-h6: normal;

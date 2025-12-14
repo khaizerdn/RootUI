@@ -1,6 +1,6 @@
 :root {
     /* p */
-    --color-p: var(--font-color-active);
+    --color-p: var(--font-color-muted);
     --font-family-p: var(--font-family-primary);
     --font-size-p: var(--font-size-md);
     --font-style-p: normal;
@@ -11,7 +11,7 @@
     --text-transform-p: none;
 
     /* p small */
-    --color-p-small: var(--font-color-active);
+    --color-p-small: var(--font-color-muted);
     --font-family-p-small: var(--font-family-primary);
     --font-size-p-small: var(--font-size-xs);
     --font-style-p-small: normal;
