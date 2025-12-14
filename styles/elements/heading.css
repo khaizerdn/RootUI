@@ -2,56 +2,56 @@
     /* h1 */
     --color-h1: var(--font-color-default);
     --font-family-h1: var(--font-family-primary);
-    --font-size-h1: 2rem;
+    --font-size-h1: 3.0517578125rem;
     --font-style-h1: normal;
     --font-variant-h1: normal;
     --font-weight-h1: var(--font-weight-bold);
     --letter-spacing-h1: normal;
-    --line-height-h1: 2.45rem;
+    --line-height-h1: 3.75rem;
     --text-transform-h1: none;
 
     /* h2 */
     --color-h2: var(--font-color-default);
     --font-family-h2: var(--font-family-primary);
-    --font-size-h2: 1.675rem;
+    --font-size-h2: 2.44140625rem;
     --font-style-h2: normal;
     --font-variant-h2: normal;
     --font-weight-h2: var(--font-weight-bold);
     --letter-spacing-h2: normal;
-    --line-height-h2: 2.05rem;
+    --line-height-h2: 3rem;
     --text-transform-h2: none;
 
     /* h3 */
     --color-h3: var(--font-color-default);
     --font-family-h3: var(--font-family-primary);
-    --font-size-h3: 1.25rem;
+    --font-size-h3: 1.953125rem;
     --font-style-h3: normal;
     --font-variant-h3: normal;
     --font-weight-h3: var(--font-weight-bold);
     --letter-spacing-h3: normal;
-    --line-height-h3: 1.5rem;
+    --line-height-h3: 2.42rem;
     --text-transform-h3: none;
 
     /* h4 */
     --color-h4: var(--font-color-default);
     --font-family-h4: var(--font-family-primary);
-    --font-size-h4: 1.125rem;
+    --font-size-h4: 1.5625rem;
     --font-style-h4: normal;
     --font-variant-h4: normal;
     --font-weight-h4: var(--font-weight-bold);
     --letter-spacing-h4: normal;
-    --line-height-h4: 1.5rem;
+    --line-height-h4: 2rem;
     --text-transform-h4: none;
 
     /* h5 */
     --color-h5: var(--font-color-default);
     --font-family-h5: var(--font-family-primary);
-    --font-size-h5: 1.125rem;
+    --font-size-h5: 1.25rem;
     --font-style-h5: normal;
     --font-variant-h5: normal;
     --font-weight-h5: var(--font-weight-bold);
     --letter-spacing-h5: normal;
-    --line-height-h5: 1.5rem;
+    --line-height-h5: 1.6rem;
     --text-transform-h5: none;
 
     /* h6 */
@@ -62,7 +62,7 @@
     --font-variant-h6: normal;
     --font-weight-h6: var(--font-weight-bold);
     --letter-spacing-h6: normal;
-    --line-height-h6: 1.25rem;
+    --line-height-h6: 1.3rem;
     --text-transform-h6: none;
 }
 

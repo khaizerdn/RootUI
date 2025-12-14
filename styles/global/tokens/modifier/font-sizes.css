@@ -1,8 +1,8 @@
 :root {
   /* Font Sizes */
-  --font-size-xs: 0.75rem;
-  --font-size-sm: 0.875rem;
+  --font-size-xs: 0.64rem;
+  --font-size-sm: 0.8rem;
   --font-size-md: 1rem;
-  --font-size-lg: 1.125rem;
-  --font-size-xl: 1.25rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.5625rem;
 }
