@@ -1,0 +1,9 @@
+:root {
+  /* Font Colors */
+  --font-color-disabled: hsl(0, 0%, 50%);
+  --font-color-muted: hsl(0, 0%, 70%);
+  --font-color-default: hsl(0, 0%, 100%);
+  --font-color-hover: var(--color-secondary-hover);
+  --font-color-focus: var(--color-secondary-focus);
+  --font-color-active: var(--color-secondary-active);
+}

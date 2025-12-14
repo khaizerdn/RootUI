@@ -1,0 +1,8 @@
+:root {
+  /* Height */
+  --height-xs: 0.25rem;
+  --height-sm: 0.5rem;
+  --height-md: 0.75rem;
+  --height-lg: 1rem;
+  --height-xl: 1.5rem;
+}

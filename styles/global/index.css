@@ -1,11 +1,11 @@
-@import url('tokens.css');
+@import url('tokens/index.css');
 @import url('defaults.css');
 
 #root {
   display: flex;
   justify-content: center;
   height: 100vh;
-  background: var(--background-color-1);
+  background: var(--color-primary-000-default);
   position: relative;
   transform: translateZ(0);
   will-change: transform;
@@ -14,10 +14,10 @@
 body {
   margin: 0;
   font-family: var(--font-family-primary);
-  font-size: var(--font-size-016);
+  font-size: var(--font-size-md);
   font-weight: var(--font-weight-normal);
   color: var(--font-color-default);
-  background-color: var(--background-color-1);
+  background-color: var(--color-primary-000-default);
   overflow-y: auto;
   overflow-x: hidden;
 }
@@ -48,8 +48,8 @@ body {
   flex-direction: column;
   box-sizing: border-box;
   width: 100%;
-  border-left: 1px solid var(--background-color-primary-default-3);
-  border-top: 1px solid var(--background-color-primary-default-3);
+  border-left: 1px solid var(--color-primary-001-default);
+  border-top: 1px solid var(--color-primary-001-default);
 }
 
 .content-wrapper {

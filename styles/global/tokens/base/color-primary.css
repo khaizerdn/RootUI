@@ -1,0 +1,25 @@
+:root {
+  /* Primary - 000 */
+  --color-primary-000-disabled: hsl(0, 0%, 0%);
+  --color-primary-000-muted: hsl(0, 0%, 0%);
+  --color-primary-000-default: hsl(0, 0%, 0%);
+  --color-primary-000-hover: hsl(0, 0%, 2%);
+  --color-primary-000-focus: hsl(0, 0%, 3%);
+  --color-primary-000-active: hsl(0, 0%, 4%);
+
+  /* Primary - 001 */
+  --color-primary-001-disabled: hsl(0, 0%, 3%);
+  --color-primary-001-muted: hsl(0, 0%, 4%);
+  --color-primary-001-default: hsl(0, 0%, 5%);
+  --color-primary-001-hover: hsl(0, 0%, 6%);
+  --color-primary-001-focus: hsl(0, 0%, 7%);
+  --color-primary-001-active: hsl(0, 0%, 8%);
+
+  /* Primary - 002 */
+  --color-primary-002-disabled: hsl(0, 0%, 8%);
+  --color-primary-002-muted: hsl(0, 0%, 9%);
+  --color-primary-002-default: hsl(0, 0%, 10%);
+  --color-primary-002-hover: hsl(0, 0%, 11%);
+  --color-primary-002-focus: hsl(0, 0%, 12%);
+  --color-primary-002-active: hsl(0, 0%, 13%);
+}

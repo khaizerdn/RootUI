@@ -1,0 +1,9 @@
+:root {
+  /* Secondary */
+  --color-secondary-disabled: hsl(220, 85%, 94%);
+  --color-secondary-muted: hsl(220, 90%, 92%);
+  --color-secondary-default: hsl(220, 95%, 90%);
+  --color-secondary-hover: hsl(220, 100%, 85%);
+  --color-secondary-focus: hsl(220, 100%, 80%);
+  --color-secondary-active: hsl(220, 100%, 74%);
+}

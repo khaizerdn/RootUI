@@ -1,0 +1,14 @@
+:root {
+  /* Font Color Status */
+  --font-color-status-danger: rgb(255, 115, 105);
+  --font-color-status-success: rgb(51, 212, 147);
+  --font-color-status-warning: rgb(255, 180, 91);
+  --font-color-status-inform: rgb(86, 182, 233);
+  
+  /* Background Colors Status */
+  --background-color-status-danger: rgb(64, 39, 38);
+  --background-color-status-success: rgb(28, 58, 47);
+  --background-color-status-warning: rgb(59, 46, 32);
+  --background-color-status-inform: rgb(31, 47, 61);
+}
+

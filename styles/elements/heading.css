@@ -2,67 +2,67 @@
     /* h1 */
     --color-h1: var(--font-color-active);
     --font-family-h1: var(--font-family-primary);
-    --font-size-h1: var(--font-size-032);
+    --font-size-h1: 2rem;
     --font-style-h1: normal;
     --font-variant-h1: normal;
     --font-weight-h1: var(--font-weight-bold);
     --letter-spacing-h1: normal;
-    --line-height-h1: var(--font-size-040);
+    --line-height-h1: 2.5rem;
     --text-transform-h1: none;
 
     /* h2 */
     --color-h2: var(--font-color-active);
     --font-family-h2: var(--font-family-primary);
-    --font-size-h2: var(--font-size-024);
+    --font-size-h2: 1.5rem;
     --font-style-h2: normal;
     --font-variant-h2: normal;
     --font-weight-h2: var(--font-weight-bold);
     --letter-spacing-h2: normal;
-    --line-height-h2: var(--font-size-028);
+    --line-height-h2: 2rem;
     --text-transform-h2: none;
 
     /* h3 */
     --color-h3: var(--font-color-active);
     --font-family-h3: var(--font-family-primary);
-    --font-size-h3: var(--font-size-020);
+    --font-size-h3: var(--font-size-xl);
     --font-style-h3: normal;
     --font-variant-h3: normal;
     --font-weight-h3: var(--font-weight-semi-bold);
     --letter-spacing-h3: normal;
-    --line-height-h3: var(--font-size-024);
+    --line-height-h3: 1.5rem;
     --text-transform-h3: none;
 
     /* h4 */
     --color-h4: var(--font-color-active);
     --font-family-h4: var(--font-family-primary);
-    --font-size-h4: var(--font-size-018);
+    --font-size-h4: var(--font-size-lg);
     --font-style-h4: normal;
     --font-variant-h4: normal;
     --font-weight-h4: var(--font-weight-semi-bold);
     --letter-spacing-h4: normal;
-    --line-height-h4: var(--font-size-020);
+    --line-height-h4: var(--font-size-xl);
     --text-transform-h4: none;
 
     /* h5 */
     --color-h5: var(--font-color-active);
     --font-family-h5: var(--font-family-primary);
-    --font-size-h5: var(--font-size-018);
+    --font-size-h5: var(--font-size-lg);
     --font-style-h5: normal;
     --font-variant-h5: normal;
     --font-weight-h5: var(--font-weight-medium);
     --letter-spacing-h5: normal;
-    --line-height-h5: var(--font-size-020);
+    --line-height-h5: var(--font-size-xl);
     --text-transform-h5: none;
 
     /* h6 */
     --color-h6: var(--font-color-active);
     --font-family-h6: var(--font-family-primary);
-    --font-size-h6: var(--font-size-016);
+    --font-size-h6: var(--font-size-md);
     --font-style-h6: normal;
     --font-variant-h6: normal;
     --font-weight-h6: var(--font-weight-normal);
     --letter-spacing-h6: normal;
-    --line-height-h6: var(--font-size-018);
+    --line-height-h6: var(--font-size-lg);
     --text-transform-h6: none;
 }
 
