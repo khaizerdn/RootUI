@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UI Architecture Showcase</title>
+    <link rel="stylesheet" href="styles/index.css">
+    <style>
+        .showcase-section {
+            padding: var(--padding-024);
+            margin: var(--margin-016);
+            background: var(--background-color-2);
+            border-radius: var(--border-radius-012);
+        }
+        
+        .showcase-section h2 {
+            margin-bottom: var(--margin-016);
+        }
+        
+        .color-swatch {
+            display: inline-block;
+            width: 60px;
+            height: 60px;
+            margin: var(--margin-008);
+            border-radius: var(--border-radius-008);
+            border: 1px solid var(--background-color-primary-default-3);
+        }
+        
+        .spacing-demo {
+            background: var(--background-color-3);
+            padding: var(--padding-016);
+            margin: var(--margin-016);
+            border-radius: var(--border-radius-008);
+        }
+    </style>
+</head>
+<body>
+    <div id="root">
+        <div class="container">
+            <div class="main-container">
+                <div class="container-content">
+                    <div class="content">
+                        <div class="content-wrapper">
+                            <div class="showcase-section">
+                                <h1>UI Architecture Showcase</h1>
+                                <p>This page demonstrates the UI architectural system with design tokens, typography, and layout components.</p>
+                            </div>
+
+                            <div class="showcase-section">
+                                <h2>Typography</h2>
+                                <h1>Heading 1 - Main Title</h1>
+                                <h2>Heading 2 - Section Title</h2>
+                                <h3>Heading 3 - Subsection</h3>
+                                <h4>Heading 4 - Minor Section</h4>
+                                <h5>Heading 5 - Small Heading</h5>
+                                <h6>Heading 6 - Smallest Heading</h6>
+                                <p>This is a regular paragraph demonstrating the default paragraph styling. It uses the Inter font family and follows the design system's typography scale.</p>
+                                <p class="small">This is a small paragraph variant for secondary text or captions.</p>
+                            </div>
+
+                            <div class="showcase-section">
+                                <h2>Design Tokens - Colors</h2>
+                                <p>Primary color scale (grayscale):</p>
+                                <div>
+                                    <div class="color-swatch" style="background: var(--color-primary-5);"></div>
+                                    <div class="color-swatch" style="background: var(--color-primary-10);"></div>
+                                    <div class="color-swatch" style="background: var(--color-primary-15);"></div>
+                                    <div class="color-swatch" style="background: var(--color-primary-20);"></div>
+                                    <div class="color-swatch" style="background: var(--color-primary-25);"></div>
+                                    <div class="color-swatch" style="background: var(--color-primary-30);"></div>
+                                    <div class="color-swatch" style="background: var(--color-primary-35);"></div>
+                                    <div class="color-swatch" style="background: var(--color-primary-40);"></div>
+                                    <div class="color-swatch" style="background: var(--color-primary-45);"></div>
+                                    <div class="color-swatch" style="background: var(--color-primary-50);"></div>
+                                </div>
+                                <hr>
+                                <p>Status colors:</p>
+                                <p style="color: var(--font-color-status-danger);">Danger status text</p>
+                                <p style="color: var(--font-color-status-success);">Success status text</p>
+                                <p style="color: var(--font-color-status-warning);">Warning status text</p>
+                                <p style="color: var(--font-color-status-inform);">Inform status text</p>
+                            </div>
+
+                            <div class="showcase-section">
+                                <h2>Design Tokens - Spacing</h2>
+                                <div class="spacing-demo" style="gap: var(--gap-008);">
+                                    <p>Gap 008 (0.5rem)</p>
+                                </div>
+                                <div class="spacing-demo" style="gap: var(--gap-016);">
+                                    <p>Gap 016 (1rem)</p>
+                                </div>
+                                <div class="spacing-demo" style="gap: var(--gap-024);">
+                                    <p>Gap 024 (1.5rem)</p>
+                                </div>
+                                <div class="spacing-demo" style="gap: var(--gap-032);">
+                                    <p>Gap 032 (2rem)</p>
+                                </div>
+                            </div>
+
+                            <div class="showcase-section">
+                                <h2>Design Tokens - Border Radius</h2>
+                                <div style="display: flex; gap: var(--gap-016); flex-wrap: wrap;">
+                                    <div style="width: 80px; height: 80px; background: var(--background-color-3); border-radius: var(--border-radius-004);"></div>
+                                    <div style="width: 80px; height: 80px; background: var(--background-color-3); border-radius: var(--border-radius-008);"></div>
+                                    <div style="width: 80px; height: 80px; background: var(--background-color-3); border-radius: var(--border-radius-012);"></div>
+                                    <div style="width: 80px; height: 80px; background: var(--background-color-3); border-radius: var(--border-radius-016);"></div>
+                                    <div style="width: 80px; height: 80px; background: var(--background-color-3); border-radius: var(--border-radius-024);"></div>
+                                    <div style="width: 80px; height: 80px; background: var(--background-color-3); border-radius: var(--border-radius-999);"></div>
+                                </div>
+                            </div>
+
+                            <div class="showcase-section">
+                                <h2>Layout Components</h2>
+                                <p>The layout system uses flexbox-based containers:</p>
+                                <ul>
+                                    <li><code>.container</code> - Main flex container</li>
+                                    <li><code>.main-container</code> - Horizontal layout container</li>
+                                    <li><code>.container-content</code> - Content wrapper</li>
+                                    <li><code>.content</code> - Main content area with borders</li>
+                                    <li><code>.content-wrapper</code> - Inner content wrapper</li>
+                                </ul>
+                            </div>
+
+                            <div class="showcase-section">
+                                <h2>Responsive Design</h2>
+                                <p>The system includes responsive breakpoints:</p>
+                                <ul>
+                                    <li>Small mobile: 1px - 320px</li>
+                                    <li>Mobile: 320px - 768px</li>
+                                    <li>Tablet: 768px - 1024px</li>
+                                    <li>Desktop: 1024px - 1280px</li>
+                                    <li>Large desktop: 1280px - 1920px</li>
+                                    <li>Full HD: 1920px and above (max-width: 1440px)</li>
+                                </ul>
+                            </div>
+
+                            <div class="showcase-section">
+                                <h2>Font Sizes</h2>
+                                <p style="font-size: var(--font-size-010);">Font size 010 (0.625rem)</p>
+                                <p style="font-size: var(--font-size-012);">Font size 012 (0.75rem)</p>
+                                <p style="font-size: var(--font-size-014);">Font size 014 (0.875rem)</p>
+                                <p style="font-size: var(--font-size-016);">Font size 016 (1rem) - Default</p>
+                                <p style="font-size: var(--font-size-018);">Font size 018 (1.125rem)</p>
+                                <p style="font-size: var(--font-size-020);">Font size 020 (1.25rem)</p>
+                                <p style="font-size: var(--font-size-024);">Font size 024 (1.5rem)</p>
+                                <p style="font-size: var(--font-size-028);">Font size 028 (1.75rem)</p>
+                                <p style="font-size: var(--font-size-032);">Font size 032 (2rem)</p>
+                                <p style="font-size: var(--font-size-040);">Font size 040 (2.5rem)</p>
+                                <p style="font-size: var(--font-size-048);">Font size 048 (3rem)</p>
+                            </div>
+
+                            <div class="showcase-section">
+                                <h2>Font Weights</h2>
+                                <p style="font-weight: var(--font-weight-thin);">Font weight thin (100)</p>
+                                <p style="font-weight: var(--font-weight-extra-light);">Font weight extra light (200)</p>
+                                <p style="font-weight: var(--font-weight-light);">Font weight light (300)</p>
+                                <p style="font-weight: var(--font-weight-normal);">Font weight normal (400) - Default</p>
+                                <p style="font-weight: var(--font-weight-medium);">Font weight medium (500)</p>
+                                <p style="font-weight: var(--font-weight-semi-bold);">Font weight semi bold (600)</p>
+                                <p style="font-weight: var(--font-weight-bold);">Font weight bold (700)</p>
+                                <p style="font-weight: var(--font-weight-extra-bold);">Font weight extra bold (800)</p>
+                                <p style="font-weight: var(--font-weight-black);">Font weight black (900)</p>
+                            </div>
+
+                            <div class="showcase-section">
+                                <h2>Padding Tokens</h2>
+                                <div style="background: var(--background-color-3); padding: var(--padding-004); margin: var(--margin-008); border-radius: var(--border-radius-008);">Padding 004 (0.25rem)</div>
+                                <div style="background: var(--background-color-3); padding: var(--padding-008); margin: var(--margin-008); border-radius: var(--border-radius-008);">Padding 008 (0.5rem)</div>
+                                <div style="background: var(--background-color-3); padding: var(--padding-012); margin: var(--margin-008); border-radius: var(--border-radius-008);">Padding 012 (0.75rem)</div>
+                                <div style="background: var(--background-color-3); padding: var(--padding-016); margin: var(--margin-008); border-radius: var(--border-radius-008);">Padding 016 (1rem)</div>
+                                <div style="background: var(--background-color-3); padding: var(--padding-020); margin: var(--margin-008); border-radius: var(--border-radius-008);">Padding 020 (1.25rem)</div>
+                                <div style="background: var(--background-color-3); padding: var(--padding-024); margin: var(--margin-008); border-radius: var(--border-radius-008);">Padding 024 (1.5rem)</div>
+                                <div style="background: var(--background-color-3); padding: var(--padding-032); margin: var(--margin-008); border-radius: var(--border-radius-008);">Padding 032 (2rem)</div>
+                            </div>
+
+                            <div class="showcase-section">
+                                <h2>Margin Tokens</h2>
+                                <div style="background: var(--background-color-3); padding: var(--padding-016); margin: var(--margin-002); border-radius: var(--border-radius-008);">Margin 002 (0.125rem)</div>
+                                <div style="background: var(--background-color-3); padding: var(--padding-016); margin: var(--margin-004); border-radius: var(--border-radius-008);">Margin 004 (0.25rem)</div>
+                                <div style="background: var(--background-color-3); padding: var(--padding-016); margin: var(--margin-008); border-radius: var(--border-radius-008);">Margin 008 (0.5rem)</div>
+                                <div style="background: var(--background-color-3); padding: var(--padding-016); margin: var(--margin-016); border-radius: var(--border-radius-008);">Margin 016 (1rem)</div>
+                                <div style="background: var(--background-color-3); padding: var(--padding-016); margin: var(--margin-024); border-radius: var(--border-radius-008);">Margin 024 (1.5rem)</div>
+                                <div style="background: var(--background-color-3); padding: var(--padding-016); margin: var(--margin-032); border-radius: var(--border-radius-008);">Margin 032 (2rem)</div>
+                            </div>
+
+                            <div class="showcase-section">
+                                <h2>Background Color Variants</h2>
+                                <div style="display: flex; gap: var(--gap-016); flex-wrap: wrap;">
+                                    <div style="width: 100px; height: 100px; background: var(--background-color-1); border-radius: var(--border-radius-008); border: 1px solid var(--background-color-primary-default-3);"></div>
+                                    <div style="width: 100px; height: 100px; background: var(--background-color-2); border-radius: var(--border-radius-008); border: 1px solid var(--background-color-primary-default-3);"></div>
+                                    <div style="width: 100px; height: 100px; background: var(--background-color-3); border-radius: var(--border-radius-008); border: 1px solid var(--background-color-primary-default-3);"></div>
+                                    <div style="width: 100px; height: 100px; background: var(--background-color-4); border-radius: var(--border-radius-008); border: 1px solid var(--background-color-primary-default-3);"></div>
+                                </div>
+                                <p style="margin-top: var(--margin-016);">Background color states (using level 1):</p>
+                                <div style="display: flex; gap: var(--gap-016); flex-wrap: wrap;">
+                                    <div style="width: 100px; height: 100px; background: var(--background-color-primary-disabled-1); border-radius: var(--border-radius-008); border: 1px solid var(--background-color-primary-default-3);"></div>
+                                    <div style="width: 100px; height: 100px; background: var(--background-color-primary-muted-1); border-radius: var(--border-radius-008); border: 1px solid var(--background-color-primary-default-3);"></div>
+                                    <div style="width: 100px; height: 100px; background: var(--background-color-primary-default-1); border-radius: var(--border-radius-008); border: 1px solid var(--background-color-primary-default-3);"></div>
+                                    <div style="width: 100px; height: 100px; background: var(--background-color-primary-hover-1); border-radius: var(--border-radius-008); border: 1px solid var(--background-color-primary-default-3);"></div>
+                                    <div style="width: 100px; height: 100px; background: var(--background-color-primary-active-1); border-radius: var(--border-radius-008); border: 1px solid var(--background-color-primary-default-3);"></div>
+                                    <div style="width: 100px; height: 100px; background: var(--background-color-primary-selected-1); border-radius: var(--border-radius-008); border: 1px solid var(--background-color-primary-default-3);"></div>
+                                </div>
+                            </div>
+
+                            <div class="showcase-section">
+                                <h2>Shadows</h2>
+                                <div style="display: flex; gap: var(--gap-024); flex-wrap: wrap; align-items: center;">
+                                    <div style="width: 120px; height: 120px; background: var(--background-color-2); border-radius: var(--border-radius-012); box-shadow: var(--shadow-1);"></div>
+                                    <div style="width: 120px; height: 120px; background: var(--background-color-2); border-radius: var(--border-radius-012); box-shadow: var(--shadow-2);"></div>
+                                    <div style="width: 120px; height: 120px; background: var(--background-color-2); border-radius: var(--border-radius-012); box-shadow: var(--shadow-3);"></div>
+                                </div>
+                                <p style="margin-top: var(--margin-016);">Shadow 1, Shadow 2, Shadow 3</p>
+                            </div>
+
+                            <div class="showcase-section">
+                                <h2>Additional Content Section</h2>
+                                <p>This section demonstrates that the page is fully scrollable. You can scroll through all the design tokens and components showcased above.</p>
+                                <p>The UI architecture system provides a comprehensive set of design tokens that can be used consistently across the entire application.</p>
+                                <p>All values are defined as CSS custom properties (variables) in the tokens.css file, making it easy to maintain and update the design system.</p>
+                            </div>
+
+                            <div class="showcase-section">
+                                <h2>End of Showcase</h2>
+                                <p>You've reached the end of the UI Architecture showcase. If you can see this section, the page is successfully scrollable!</p>
+                                <p>All the CSS files have been copied exactly from the source directory (excluding layout.module.css as requested).</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
